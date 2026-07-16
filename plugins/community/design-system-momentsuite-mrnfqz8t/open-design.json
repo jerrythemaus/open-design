@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "design-system-momentsuite-mrnfqz8t",
+  "title": "Design System: Momentsuite",
+  "version": "0.1.0",
+  "description": "--- name: Momentsuite description: The strategic brain for hospitality marketing — a violet-lit studio loft for owners and agencies. colors: brand-violet: \"oklch(0.5588 0.2882 302.09)\" brand-green: \"oklch(0.74 0.16 125)\"",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
